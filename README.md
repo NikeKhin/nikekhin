@@ -1,5 +1,5 @@
-## Edge, embedded, embodied SW architecture 
-- [blog pages](https://nikekhin.github.io)💬
+## Edge, embedded and embodied SW architecture 
+- [Blog](https://nikekhin.github.io) 💬
 
 ## Projects
 - [relibc-qnx](https://github.com/NikeKhin/relibc-qnx): [relibc](https://gitlab.redox-os.org/redox-os/relibc), the standard C library written in Rust for QNX Neutrino 7.1 and 8.0 on AArch64. QNX applications can be developed with standard Arm GNU Toolchain's GCC for C and C++.
